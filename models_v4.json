@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-20T17:16:53+09:00",
+  "updated_at": "2026-11-25T10:12:35+09:00",
   "models": [
     {
       "id": "BRH",
@@ -87,6 +87,19 @@
       },
       "minimum_selector_version": 5,
       "added_at": "2026-11-18"
+    },
+    {
+      "id": "Crumbly Cheddar",
+      "name": "Crumbly Cheddar",
+      "base_url": "https://raw.githubusercontent.com/happymaj11r/openpilot-models/main/models/Crumbly Cheddar",
+      "files": {
+        "driving_supercombo.onnx": {
+          "size": 69699272,
+          "sha256": "962396e7909556af6a9c7bfb7ad6db01a8d2c8da0760379eb71efda004cb3548"
+        }
+      },
+      "minimum_selector_version": 5,
+      "added_at": "2026-11-25"
     },
     {
       "id": "DTRv6",
@@ -1433,5 +1446,5 @@
     }
   ],
   "key_id": "key_2025_01",
-  "signature": "YgxSqqxivpW65ljueie4ECiYzgxx+u3/CaH0iFzy/MzYkbWsQ65jB2oiBF8TUaTUuNIRRtRvfHZpH/kP4OS3Bw=="
+  "signature": "YdK8iBwVALUiPRElahJ8oVwc4FWLoLepbGvI4FUKIaTfD14bGU59rWBKKcYsxHL/MWIExONX03NK01AiBmQABA=="
 }
