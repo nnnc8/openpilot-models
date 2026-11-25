@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-25T10:12:35+09:00",
+  "updated_at": "2026-11-25T10:13:35+09:00",
   "models": [
     {
       "id": "CD210",
@@ -1017,5 +1017,5 @@
     }
   ],
   "key_id": "key_2025_01",
-  "signature": "t0OHb16EQK4dPtKKN8hzfbNmU20a1lD6021CLXbErvg3QFJiQCfX8e7JBZHcCA3gs3uveRjh19KlpdP3hKvTAQ=="
+  "signature": "eYBTSlDqo+MBKBnrGIZltneFItnsWNLOGsKWNyAmsZqY61wXzbIHoqFs8OI+Q63c1pctUd+SUc8g11cszP2WBg=="
 }

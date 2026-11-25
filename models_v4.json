@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-25T10:12:35+09:00",
+  "updated_at": "2026-11-25T10:13:35+09:00",
   "models": [
     {
       "id": "BRH",
@@ -1105,6 +1105,19 @@
       "added_at": "2026-11-03"
     },
     {
+      "id": "Smoked Cheddar",
+      "name": "Smoked Cheddar",
+      "base_url": "https://raw.githubusercontent.com/happymaj11r/openpilot-models/main/models/Smoked Cheddar",
+      "files": {
+        "driving_supercombo.onnx": {
+          "size": 69700577,
+          "sha256": "1fde7dcba06458495ceefed58cc62757ffa236972eb38446540208704d4c3716"
+        }
+      },
+      "minimum_selector_version": 5,
+      "added_at": "2026-11-25"
+    },
+    {
       "id": "TSFDO",
       "name": "TSFDO",
       "base_url": "https://raw.githubusercontent.com/happymaj11r/openpilot-models/main/models/TSFDO",
@@ -1446,5 +1459,5 @@
     }
   ],
   "key_id": "key_2025_01",
-  "signature": "YdK8iBwVALUiPRElahJ8oVwc4FWLoLepbGvI4FUKIaTfD14bGU59rWBKKcYsxHL/MWIExONX03NK01AiBmQABA=="
+  "signature": "tS1KvRkN0nCwE2hlUOrE1+GXW3vTLwxAb45Bi43VQ0peLLYmIL7FSdFojwye2Dgv1eGLM/ZEKPyjjUQfSILBBg=="
 }

@@ -12,6 +12,7 @@ Custom driving models for openpilot (carrot fork).
 
 | ID | Name | Size | Added |
 |----|------|------|-------|
+| Smoked Cheddar | Smoked Cheddar | 66.5MB | 2026-11-25 |
 | Crumbly Cheddar | Crumbly Cheddar | 66.5MB | 2026-11-25 |
 | Cheddar | Cheddar | 66.4MB | 2026-11-18 |
 | CHv2 | CHv2 | 78.7MB | 2026-11-06 |
